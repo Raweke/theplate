@@ -1,0 +1,12 @@
+{
+  "name": "The Plate",
+  "short_name": "The Plate",
+  "description": "Suivi nutrition : journal, scan, recettes et programmes",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F8F4",
+  "theme_color": "#4CAF50",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]
+}
