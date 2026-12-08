@@ -1009,7 +1009,7 @@ function renderToday(v){
  const left=T.kcal-tot.kcal;
  let h=`<section class="kcard"><div class="kline">${left>=0?`Tu peux encore manger <b>${nf(left)}</b> calories`:`Tu as dépassé de <b>${nf(-left)}</b> calories`}</div>
  <div class="kbar ${left<0?'over':''}"><i style="width:${clamp(tot.kcal/Math.max(1,T.kcal)*100,0,100)}%"></i></div>
- <div class="row between ksub"><span class="g">${nf(tot.kcal)} calories consommées</span><span class="muted">Objectif : ${nf(T.kcal)}</span></div></section>
+ <div class="ksub muted">Objectif : ${nf(T.kcal)} calories</div></section>
  <div class="macs">${macCard('Glucides',tot.c,T.c,'c',I.wheat)}${macCard('Protéines',tot.p,T.p,'p',I.drop)}${macCard('Graisses',tot.l,T.l,'l',I.fat)}</div>`;
  sl.forEach(s=>{
   const es=day.entries.filter(e=>clamp(e.slot??0,0,sl.length-1)===s.i),st=sumM(es);
