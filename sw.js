@@ -1,5 +1,5 @@
 // The Plate : service worker, réseau d'abord puis cache en secours
-const CACHE='theplate-v4';
+const CACHE='theplate-v5';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
